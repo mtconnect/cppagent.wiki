@@ -20,7 +20,7 @@ The agent main responsibility is data collection, transformation, and delivery t
 ## Quick Start (Windows)
 
 
-- [>] Download the pre-built Agent from [Releases](http://github.com/mtconnect/cppagent/releases)
+* Download the pre-built Agent from [Releases](http://github.com/mtconnect/cppagent/releases)
 * unzip the archive
   * The agent executable is in the `bin` directory with a sample `agent.cfg` file
   * The distribution comes with an example `Device.xml` file providing a description of the machine
