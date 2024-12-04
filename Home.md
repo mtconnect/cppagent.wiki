@@ -1,6 +1,6 @@
 Welcome to the cppagent wiki!
 
-[MQTT](#mqtt)
+
 ## MTConnect C++ Reference Agent Documentation
 <BR></BR>
 # <span style="color:blue">Reference MTConnect Agent
