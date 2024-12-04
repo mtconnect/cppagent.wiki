@@ -12,13 +12,13 @@ The C++ Agent provides the fullest implementation of the standard available at t
 The agent has a rich level of configuration and is capable of serving up content from the local file system and allowing changes to be pushed. To get the full details on the configuration, again, visit the [C++ Agent github page](http://github.com/mtconnect/cppagent) and scroll down to the readme file. There are many features built in to the agent, some documented better than others. We will try to document some of the more interesting capabilities on these pages.
 
 ## Responsibilities
-___
+
 The MTConnect agent receives data from an adapter and transforms it as required by the MTConnect standard. The adapter communicates with the device's propriatary interface and delivers a simple pipe-delimited stream of data on change. The agent take the stream of data and associates it with the data model, performs any conversions, and then renders it in XML or JSON according to the standard. The agent exists to facilitate implemention by providing the protocol and transformat responsibilities away from the adapter. 
 
 The agent main responsibility is data collection, transformation, and delivery to various sinks (destination protocols). The agent supports REST as the primary method using HTTP optionally with TLS (SSL) according to the MTConnect standard. Starting with version 2.0, various plugins are available for OPC UA, Kafka, InfluxDB, and MQTT.
 
 ## Quick Start (Windows)
----
+
 
 - [>] Download the pre-built Agent from [Releases](http://github.com/mtconnect/cppagent/releases)
 * unzip the archive
@@ -30,7 +30,10 @@ The agent main responsibility is data collection, transformation, and delivery t
        C:> agent debug
 ```       
    > replace `<version>` with the release version number, such as `2.0.0.7`
- * Open a browser and navigate to: `http://localhost:5000/probe`
+ * Open a browser and navigate to: 
+```cmd
+     http://localhost:5000/probe
+```
  
  
  * Configure the agent for your machine and adapter
