@@ -1,12 +1,12 @@
 Welcome to the cppagent wiki!
 
+[MQTT](#mqtt)
 ## MTConnect C++ Reference Agent Documentation
 <BR></BR>
 # <span style="color:blue">Reference MTConnect Agent
 ---
 </span>
 
-[MQTT](##mqtt)
 The MTConnect implementation that has been most closely tracking the MTConnect standard and is used in most production implementation is the C++ Agent that resides on the MTConnect project pages of github [C++ Agent](http://github.com/mtconnect/cppagent). 
 
 As part of the effort, we also provide pre-built Windows x86 binaries that are statically linked and can be run on any Windows computer dating from around Windows XP SP2 and later. Earlier builds are possible, but these will be left up to the reader. The pre-built binaries can be found at: [C++ Agent Releases](http://github.com/mtconnect/cppagent/releases).
