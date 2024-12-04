@@ -1,6 +1,6 @@
 Welcome to the cppagent wiki!
 
-[[MTConnect C&plus&plus Reference Agent Documentation]]
+[[MTConnect C&quot&quot Reference Agent Documentation]]
 ## MTConnect C++ Reference Agent Documentation
 <BR></BR>
 # <span style="color:blue">Reference MTConnect Agent
