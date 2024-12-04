@@ -44,7 +44,7 @@ The agent main responsibility is data collection, transformation, and delivery t
    * Another agent
    * Plugins available for OPC UA and other protocols.
    
-See [Building the C++ Agent](#building-the-c-plus-plus-agent) for further install options, operating systems, and platforms.
+See [Building the C++ Agent](#building-the-c&plus;&plus;-agent) for further install options, operating systems, and platforms.
 
 
 ## Usage and Configuration
@@ -56,7 +56,7 @@ See [Building the C++ Agent](#building-the-c-plus-plus-agent) for further instal
 [Adapter Connectivity](/Agent-Adapter-Connectivity "wikilink")
 
 
-## Building the C Plus Plus Agent
+## Building the C&plus;&plus; Agent
   
 The agent build is dependent on the following utilities:
 
