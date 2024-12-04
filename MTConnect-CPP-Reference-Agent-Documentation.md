@@ -1,7 +1,6 @@
 ## MTConnect C++ Reference Agent Documentation
 <BR></BR>
 # <span style="color:blue">Reference MTConnect Agent
----
 </span>
 
 The MTConnect implementation that has been most closely tracking the MTConnect standard and is used in most production implementation is the C++ Agent that resides on the MTConnect project pages of github [C++ Agent](http://github.com/mtconnect/cppagent). 
