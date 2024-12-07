@@ -1,1 +1,0 @@
-## MTConnect C++ Reference Agent Documentation
