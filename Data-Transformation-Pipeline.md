@@ -1,4 +1,4 @@
-# MTConnect Agent Pipeline Architecture
+# MTConnect Reference Agent Pipeline Architecture
 
 ## Overview
 
