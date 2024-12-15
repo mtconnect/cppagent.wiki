@@ -1,4 +1,4 @@
-# Welcome to the `MTConnect` C++ Reference Agent(cppagent) wiki!
+## Welcome to the `MTConnect` C++ Reference Agent(cppagent) wiki!
 
 * [[MTConnect CPP Reference Agent Documentation]]
 * [[Change History]]
