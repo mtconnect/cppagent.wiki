@@ -4,4 +4,4 @@
 * [[MTConnect Reference Agent Changes]]
 * [Developing Agent Plug-ins](https://github.com/mtconnect/cppagent/wiki/Agent-Plug%E2%80%90ins)
 
-[TRANSFORMS](https://github.com/mtconnect/mtcup/tree/main/images/transforms.png)
+[TRANSFORMS](./mtcup/tree/main/images/transforms.png)
