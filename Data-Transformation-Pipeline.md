@@ -61,5 +61,5 @@ If it is data, the payload is assumed to be SHDR and is passed to the SHDR mappe
 
 When using the mruby embedded language, one can write dynamic scripted transformation. Learn more about how to do so at [Data Transformation using Ruby][ruby_transformation].
 
-[ruby_transformation]: /Data-Transformation-Using-Ruby "wikilink"
+[ruby_transformation]: [Data-Transformation-Using-Ruby] "wikilink"
 
