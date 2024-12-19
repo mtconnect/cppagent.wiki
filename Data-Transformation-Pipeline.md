@@ -2,13 +2,12 @@
 
 ## Overview
 
-The MTConnect Agent uses a data transformation pipeline to provide a flexible and mutable mechanism for processing incoming data from various sources and allowing for reusability of common transform components. 
+The MTConnect Agent uses a data transformation pipeline to provide a flexible and mutable mechanism for processing incoming data from various sources and allowing for re-usability of common transform components. 
 
 ## Transforms
 
-The transfrom is a simple class that takes checks to see if it can transform an entity and, if applicable, applies a transformation to the entity. The result is another entity, 
-[TransformsNew](https://github.com/mtconnect/mtcup/blob/main/images/transforms.png)
-![Transforms](https://mtconnect.nyc3.cdn.digitaloceanspaces.com/Reference_Agent_Wiki_Images/transforms.png)
+The transform is a simple class that takes checks to see if it can transform an entity and, if applicable, applies a transformation to the entity. The result is another entity, 
+![TransformsNew](https://github.com/mtconnect/mtcup/blob/main/images/transforms.png)
 
 A transform has two required capabilities: `Guard` and `Transform`. The `Guard` allows the transformation to decide if the data is something it can handle if what action should be taken next. 
 
