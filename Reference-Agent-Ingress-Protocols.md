@@ -2,7 +2,7 @@
 
 ## Instructional Video
 
-There are also videos on how to develop adapters here [Other_Resources] (/Other_Resources "wikilink").
+There are also videos on how to develop adapters here [[Other Resources]].
 
 ## Protocol Overview
 
