@@ -7,7 +7,8 @@ The MTConnect Agent uses a data transformation pipeline to provide a flexible an
 ## Transforms
 
 The transform is a simple class that takes checks to see if it can transform an entity and, if applicable, applies a transformation to the entity. The result is another entity, 
-![TransformsNew](https://github.com/mtconnect/mtcup/blob/main/images/transforms.png)
+
+![Transforms](https://github.com/user-attachments/assets/e3d07b9f-c515-4af0-9d1d-630d558b733f)
 
 A transform has two required capabilities: `Guard` and `Transform`. The `Guard` allows the transformation to decide if the data is something it can handle if what action should be taken next. 
 
@@ -40,11 +41,11 @@ Pipelines are also capable of mutating themselves when plugins or scripts are lo
 
 ## Entities used in the pipelines
 
-![Pipeline Entities](https://mtcup.org/images/pipelineentities.png)
+![Pipeline Entities](https://github.com/user-attachments/assets/34b0b73a-0dc9-4502-b8db-fc37a1bd54d9)
 
 ## SHDR Adapter Pipeline
 
-![SHDR Pipeline](https://mtcup.org/images/shdrpipeline.png)
+![SHDR Pipeline](https://github.com/user-attachments/assets/0574e91e-fd8a-4ca9-8081-bc1b70e2b92f)
 
 ## MQTT Adapter Pipeline
 
@@ -54,7 +55,7 @@ At present the `JsonMapper` cannot decode the data, so it ignores it. It is assu
 
 If it is data, the payload is assumed to be SHDR and is passed to the SHDR mapper. 
 
-![MQTT Pipeline](https://mtcup.org/images/mqttpipeline.png)
+![MQTT Pipeline](https://github.com/user-attachments/assets/f80a3b9a-733a-4f56-9522-adf48eeec375)
 
 ## Ruby Transforms
 
