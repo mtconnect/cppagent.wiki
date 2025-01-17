@@ -6,7 +6,7 @@ There are also videos on how to develop adapters here [[Other Resources]].
 
 ## Protocol Overview
 
-The adapters communicate with the MTConnect agent using a simple TCP sockets protocol. TCP is merely a convenient streaming character based protocol that has been around for over 30 years and is supported on every machine known to man (except for some manufacturing equipment\!) The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. The format is a pipe delimited line of data terminated with a `<LF>` or a `<CR><LF>`, both work. The format, commonly referred to as `SHDR`, is as follows:
+The adapters communicate with the MTConnect agent using a simple TCP sockets protocol. TCP is merely a convenient streaming character based protocol that has been around for over 30 years and is supported on every machine known to man (except for some manufacturing equipment\!) The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. The format is a pipe delimited line of data terminated with a `<LF>` or a `<CR><LF>`, both work. The format, a Simple Hierarchical Data Representation commonly referred to as `SHDR`, is as follows:
 
 ```
 2013-09-01T21:00:23.0123|name|value
