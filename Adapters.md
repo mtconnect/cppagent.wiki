@@ -1,10 +1,10 @@
 ## Overview
 
-Adapter is an optional piece of hardware or software that transforms information provided by a device into a form that can be received by an MTConnect Agent. The MTConnect standard does not specify or restrict the behavior or implementation of the adapter.
+An adapter is an optional piece of hardware or software that transforms information provided by a device into a form that can be received by an MTConnect Agent. The MTConnect standard does not specify or restrict the behavior or implementation of the adapter.
 
 For many systems, the adapter that translates device data into MTConnect is a software-only solution:
 
-- For example, installing an MTConnect adapter for a Windows-based CNC controller might follow the same steps as installing drivers for desktop PC peripherals like printers or digital cameras. 
+- For example, installing an adapter for a Windows-based CNC controller might follow the same steps as installing drivers for desktop PC peripherals like printers or digital cameras. 
 
 If a device does not have a controller, or if the controller is unable to run the adapter software, an additional hardware board is installed. The adapter software then runs on the external board, e.g. on a Raspberry Pi.
 
@@ -14,7 +14,7 @@ In most cases, there is a unique adapter for every unique device model. This is 
 
 ## Adapter Connectivity
 
-The ingress to the C++ MTConnect Agent requires adapters to communicate with it using a simple TCP sockets protocol. The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. See [Adapter Connectivity.](/Agent-Adapter-Connectivity "wikilink")
+The ingress to the C++ MTConnect Reference Agent requires adapters to communicate with it using a simple TCP sockets protocol. The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. See [Adapter Connectivity.](/Agent-Adapter-Connectivity "wikilink")
 
 ## Adapter Examples
 
