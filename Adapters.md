@@ -14,7 +14,7 @@ In most cases, there is a unique adapter for every unique device model. This is 
 
 ## Adapter Connectivity
 
-The ingress to the C++ MTConnect Reference Agent requires adapters to communicate with it using a simple TCP sockets protocol. The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. See [Adapter Connectivity.](/Agent-Adapter-Connectivity "wikilink")
+The ingress to the C++ MTConnect Reference Agent requires adapters to communicate with it using a simple TCP sockets protocol. The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. See [Adapter Connectivity.](/Reference-Agent-Ingress-Protocols "wikilink")
 
 ## Adapter Examples
 
