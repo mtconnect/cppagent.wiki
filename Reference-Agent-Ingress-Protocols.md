@@ -68,7 +68,7 @@ Here we have ten samples at 10 hertz. If the 10 hertz was set as part of the dat
 ```
 ## Additional Protocols
 Since the release of Version 2.0 there are several additional ingress protocols available.
-
+[[SHDR 2.0]]
 [[MQTT JSON Ingress Protocol Version 2.0]]
 
 * AGENT
