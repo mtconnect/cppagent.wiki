@@ -12,13 +12,20 @@ If a device does not have a controller, or if the controller is unable to run th
 
 In most cases, there is a unique adapter for every unique device model. This is because most devices have their own proprietary data format that needs to be mapped or translated to the MTConnect data format.
 
+---
+
 ## Adapter Connectivity
 
 The ingress to the C++ MTConnect Reference Agent requires adapters to communicate with it using a simple TCP sockets protocol. The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. 
 
+---
+
 ## Protocols
  [[Simple_Hiearchial_Data_Representation_(SHDR)]]
 
+ [[MQTT-JSON-Ingress-Protocol-Version-2.0]]
+
+---
 
 ## Adapter Examples
 
@@ -30,3 +37,8 @@ There are Adapter examples on MTConnect GitHub that one may follow and could use
 - [TrueAnalyticsSolutions/Mtconnect.Adapter](https://github.com/TrueAnalyticsSolutions/Mtconnect.Adapter): First model-aware Adapter SDK to use the [MTConnect Transpiler](/MTConnect-Transpiler "wikilinks").
   - [TrueAnalyticsSolutions/Mtconnect.PcAdapter](https://github.com/TrueAnalyticsSolutions/Mtconnect.PcAdapter): Example Adapter to showcase communication between an Adapter and an Agent.
   - [TrueAnalyticsSolutions/Mtconnect.MakerBotAdapter](https://github.com/TrueAnalyticsSolutions/Mtconnect.MakerBotAdapter): Compatible with 5th gen MakerBots (ie. Replicator+, Mini, etc.)
+
+---
+
+## Other Adapter Resources
+[Training Resources](https://github.com/mtconnect/cppagent/wiki/Other-Resources)
