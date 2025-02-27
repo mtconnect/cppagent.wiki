@@ -21,9 +21,9 @@ The ingress to the C++ MTConnect Reference Agent requires adapters to communicat
 ---
 
 ## Protocols
- [[Simple_Hiearchial_Data_Representation_(SHDR)]]
+ * [Simple Hiearchial Data Representation (SHDR)](https://github.com/mtconnect/cppagent/wiki/Simple_Hiearchial_Data_Representation_(SHDR))
 
- [[MQTT-JSON-Ingress-Protocol-Version-2.0]]
+ * [MQTT JSON Ingress Protocol Version 2.0](https://github.com/mtconnect/cppagent/wiki/MQTT-JSON-Ingress-Protocol-Version-2.0)
 
 ---
 
@@ -41,4 +41,4 @@ There are Adapter examples on MTConnect GitHub that one may follow and could use
 ---
 
 ## Other Adapter Resources
-[Training Resources](https://github.com/mtconnect/cppagent/wiki/Other-Resources)
+* [Training Resources](https://github.com/mtconnect/cppagent/wiki/Other-Resources)
