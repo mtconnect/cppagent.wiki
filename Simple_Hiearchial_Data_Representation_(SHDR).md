@@ -15,7 +15,7 @@
 ### [V1.6 TABLE Representation](#V1.6)
 ### [V2.3 ConditionId property added to CONDITION](#V2.3)
 ### [Commands](#Commands)
-### [Heartbeat Protocol](#Heartbeat Protocol)
+### [Heartbeat Protocol](#Heartbeat-Protocol)
 ### [HTTP PUT/POST metods](#HTTP_PUT/POST_Method_of_Uploading_Data)
 
 <BR/>
