@@ -15,7 +15,7 @@
 ### [V1.6 TABLE Representation](#V1.6)
 ### [V2.3 ConditionId property added to CONDITION](#V2.3)
 ### [Commands](#Commands)
-### [Heartbeat Protocol](#Heartbeat-Protocol)
+### [Heartbeat Protocol](#Heartbeat_Protocol)
 ### [HTTP PUT/POST metods](#HTTP_PUT/POST_Method_of_Uploading_Data)
 
 <BR/>
@@ -372,7 +372,7 @@ Any other command will be logged as a warning.
 ---
 
 
-### Heartbeat Protocol<a id='Heartbeat Protocol'/>
+### Heartbeat Protocol<a id='Heartbeat_Protocol'/>
 
 The agent and the adapter have a heartbeat that makes sure each is responsive to properly handle disconnects in a timely manner. The Heartbeat frequency is set by the adapter and honored by the agent. When the agent connects to the adapter, it first sends a `* PING` and then expects the response `* PONG <timeout>` where `<timeout>` is specified in milliseconds. So if the following communications are given:
 
