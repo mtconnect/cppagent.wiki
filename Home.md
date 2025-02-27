@@ -4,4 +4,3 @@
 * [[Change History]]
 * [Developing Reference Agent Plug-ins](https://github.com/mtconnect/cppagent/wiki/Reference-Agent-Plug%E2%80%90ins)
 * [[Adapters]]
-* [[Reference Agent Ingress Protocols]]
