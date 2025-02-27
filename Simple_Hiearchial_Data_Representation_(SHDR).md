@@ -7,7 +7,7 @@
 
 ## Topics
  
-### [V1.0 Protocol Overview](#V1.0_Protocol-Overview)
+### [V1.0 Protocol Overview](#V1.0_Protocol_Overview)
 ### [V1.1 CONDITION and MESSAGE, Alarm (Deprecated)](#V1.1)
 ### [V1.2 ASSET and TIME_SERIES - Representation](#V1.2)
 ### [V1.4 RESET_TRIGGER](#V1.4)
@@ -25,7 +25,7 @@
 <BR/>
 
 
-## V1.0 Protocol Overview<a id='V1.0 Protocol Overview'/>
+## V1.0 Protocol Overview<a id='V1.0_Protocol_Overview'/>
 
 The adapters communicate with the c++ reference agent using a simple TCP sockets protocol. TCP is merely a convenient streaming character based protocol that has been around for over 30 years and is supported on every machine known to man (except for some manufacturing equipment\!) The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. The format is a pipe ‘|’ delimited data stream that begins with a timestamp and then follows with a timestamp in ISO 8601 date time format with optional decimal places. The time is required to be in UTC and therefor must have a trailing Z to indicate that no timezone (+0) is being used. The stream is terminated with a <LF> or a <CR><LF>, both work. The format is as follows for all data types except for Condition, Message, and the deprecated Alarm the format is a simple <Key>|<Value> pair. Here is a simple example of a line of SHDR:
 ```
@@ -96,7 +96,7 @@ The level can be one of the following:
 
 The `native_code` is whatever the controller call this alarm, usually a number or pneumonic representation. The `native_severity` is also controller defined and will be merely passed through. The `qualifier` can be currently `HIGH` or `LOW` and the `error_text` is just a pass through from the controller of the text from the controller.
 
- **Note:** See change in [[Simple_Hiearchial_Data_Representation_(SHDR)#V2.3|V2.3 ConditionId property added.]]
+ **Note:** See change in [V2.3 ConditionId property added.](#V2.3)
 
 #### Message
 
@@ -185,7 +185,7 @@ Partial updates to assets is also possible by using the @UPDATE_ASSET@ key, but 
 ---
 ---
 
-### V1.4
+### V1.4<a id='V1.4'/>
 #### `RESET_TRIGGER`
 This added the ability to announce a reset has been triggered. If we have a part count named `pcount` that gets reset daily, the new protocol is as follows:
 
@@ -202,7 +202,7 @@ To specify the duration of the static, indicate it with an `@` sign after the ti
 ---
 ---
 
-### V1.5	
+### V1.5<a id='V1.5'/>	
 #### `DATA_SET` Representation
 
 The protocol is similar to time series where each pair is space delimited. The agent automatically removes duplicate values from the stream and allows for addition, deletion and resetting of the values. The format is as follows:
@@ -262,7 +262,7 @@ One can quote values using the following methods: `"<text>"`, `'<text>'`, and `{
 ---
 ---
 
-### V1.6
+### V1.6<a id='V1.6'/>
 
 #### `TABLE` Representation
 
@@ -279,7 +279,7 @@ All the reset rules of data set apply to tables and the values are treated as a 
 ---
 ---
 
-### V2.3
+### V2.3<a id='V2.3'/>
 
 #### Conditions
 
@@ -305,7 +305,7 @@ Condition id is set to condition_id and native code is not set
 ---
 
 
-### Commands
+### Commands<a id='Commands'/>
 
 There are a number of commands that can be sent as part of the adapter stream. These change some dynamic elements of the device information, the interpretation of the data, or the associated default device. Commands are given on a single line starting with an asterisk `* ` as the first character of the line and followed by a <key>: <value>. They are as follows:
 
@@ -395,7 +395,7 @@ Just as with the SHDR protocol, these messages must end with an LF (ASCII 10) or
 ---
 ---
 
-### HTTP PUT/POST Method of Uploading Data
+### HTTP PUT/POST Method of Uploading Data<a id='HTTP_PUT/POST_Method_of_Uploading_Data'/>
 
 There are two configuration settings mentioned above: `AllowPut` and `AllowPutFrom`. `AllowPut` alone will allow any process to use `HTTP` `POST` or `PUT` to send data to the agent and modify values. To restrict this to a limited number of machines, you can list the IP Addresses that are allowed to `POST` data to the agent. 
 
