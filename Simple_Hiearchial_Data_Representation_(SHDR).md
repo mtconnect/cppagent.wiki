@@ -15,7 +15,7 @@
 ### [V1.6 TABLE Representation](#V1.6)
 ### [V2.3 ConditionId property added to CONDITION](#V2.3)
 ### [Commands](#Commands)
-### [Heartbeat Protocol](#Heartbeat_Protocol)
+### [Heartbeat Protocol](#Heartbeat Protocol)
 ### [HTTP PUT/POST metods](#HTTP_PUT/POST_Method_of_Uploading_Data)
 
 <BR/>
@@ -25,7 +25,7 @@
 <BR/>
 
 
-## V1.0 Protocol Overview
+## V1.0 Protocol Overview<a id='V1.0 Protocol Overview'/>
 
 The adapters communicate with the c++ reference agent using a simple TCP sockets protocol. TCP is merely a convenient streaming character based protocol that has been around for over 30 years and is supported on every machine known to man (except for some manufacturing equipment\!) The semantics were chosen as the simplest possible format to get data from a device to another process with minimal overhead, but still easily verifiable. The format is a pipe ‘|’ delimited data stream that begins with a timestamp and then follows with a timestamp in ISO 8601 date time format with optional decimal places. The time is required to be in UTC and therefor must have a trailing Z to indicate that no timezone (+0) is being used. The stream is terminated with a <LF> or a <CR><LF>, both work. The format is as follows for all data types except for Condition, Message, and the deprecated Alarm the format is a simple <Key>|<Value> pair. Here is a simple example of a line of SHDR:
 ```
@@ -68,7 +68,7 @@ If the value itself contains a pipe character `|` the pipe must be escaped using
 ---
 ---
 
-### V1.1
+### V1.1<a id='V1.1'/>
 
 #### Conditions
 
@@ -107,7 +107,7 @@ The message is simply a `|name|native_code|message` where the `native_code` is s
 ```
 
 
-### V1.2
+### V1.2<a id='V1.2'/>
 
 #### `TIME_SERIES` Representation
 
@@ -372,7 +372,7 @@ Any other command will be logged as a warning.
 ---
 
 
-### Heartbeat Protocol
+### Heartbeat Protocol<a id='Heartbeat Protocol'/>
 
 The agent and the adapter have a heartbeat that makes sure each is responsive to properly handle disconnects in a timely manner. The Heartbeat frequency is set by the adapter and honored by the agent. When the agent connects to the adapter, it first sends a `* PING` and then expects the response `* PONG <timeout>` where `<timeout>` is specified in milliseconds. So if the following communications are given:
 
