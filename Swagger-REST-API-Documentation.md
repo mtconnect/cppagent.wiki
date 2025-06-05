@@ -36,6 +36,8 @@ Provides metadata service for the MTConnect Devices information model for all de
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /asset
 
 #### GET
@@ -64,6 +66,8 @@ Returns up to `count` assets
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /asset/{assetIds}
 
 #### GET
@@ -86,6 +90,8 @@ Returns a set of assets identified by asset ids `asset` separated by semi-colon 
 | Code | Description |
 | ---- | ----------- |
 | 200 | OK |
+
+---
 
 ### /assets
 
@@ -115,6 +121,8 @@ Returns up to `count` assets
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /assets/{assetIds}
 
 #### GET
@@ -138,6 +146,8 @@ Returns a set assets identified by asset ids `asset` separated by semi-colon (;)
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /cancel/id={string}
 
 #### GET
@@ -160,6 +170,8 @@ Cancels a streaming sample request
 | Code | Description |
 | ---- | ----------- |
 | 200 | OK |
+
+---
 
 ### /current
 
@@ -189,6 +201,8 @@ Gets a stapshot of the state of all the observations for all devices optionally 
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /probe
 
 #### GET
@@ -213,6 +227,8 @@ Provides metadata service for the MTConnect Devices information model for all de
 | Code | Description |
 | ---- | ----------- |
 | 200 | OK |
+
+---
 
 ### /sample
 
@@ -245,6 +261,8 @@ Gets a time series of at maximum `count` observations for all devices optionally
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /{device}
 
 #### GET
@@ -270,6 +288,8 @@ Provides metadata service for the MTConnect Devices information model for device
 | Code | Description |
 | ---- | ----------- |
 | 200 | OK |
+
+---
 
 ### /{device}/asset
 
@@ -300,6 +320,8 @@ Returns up to `count` assets for deivce `device`
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /{device}/assets
 
 #### GET
@@ -328,6 +350,8 @@ Returns up to `count` assets for deivce `device`
 | Code | Description |
 | ---- | ----------- |
 | 200 | OK |
+
+---
 
 ### /{device}/current
 
@@ -358,6 +382,8 @@ Gets a stapshot of the state of all the observations for device `device` optiona
 | ---- | ----------- |
 | 200 | OK |
 
+---
+
 ### /{device}/probe
 
 #### GET
@@ -383,6 +409,8 @@ Provides metadata service for the MTConnect Devices information model for device
 | Code | Description |
 | ---- | ----------- |
 | 200 | OK |
+
+---
 
 ### /{device}/sample
 
