@@ -1,7 +1,10 @@
 ## Change History
 
-* Version 2.3.0 Support for all Version 2.3 standard changes and JSON ingress to MQTT adapter.
-* Version 2.2.0 Support for all Version 2.2 standard changes and dynamic configuration from adapters. 
+* Version 2.5 Support for all Version 2.5 standard changes, WebSocket support, and deprecation of origninal MqttSink
+  * Mqtt2Service is now the MqttService. 
+* Version 2.4 Support for all Verision 2.5 standard changes
+* Version 2.3 Support for all Version 2.3 standard changes and JSON ingress to MQTT adapter.
+* Version 2.2 Support for all Version 2.2 standard changes and dynamic configuration from adapters. 
   * Upgraded conan build package to conan 2.
 * Version 2.1.0 Added MQTT Sink, Agent Restart and new JSON format (version 2)
 * Version 2.0.0: Rearchitecture of the agent with the following additions:
