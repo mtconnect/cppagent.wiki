@@ -30,6 +30,8 @@ The MTConnect agent is capable of producing a [Swagger](https://swagger.io) docu
 
 ## WebSocket API
 
+For information on WebSockets, please see [WebSocket – Wikipedia](https://en.wikipedia.org/wiki/WebSocket)
+
 The WebSocket API uses the same parameters as the REST API; the only addition is the required `id` to determine which response is related to which request. The `id` also allows one to cancel the request when it is streaming. 
 
 For WebSockets, you need to connect to the server, upgrade the HTTP connection to WebSockets, and then send requests:
