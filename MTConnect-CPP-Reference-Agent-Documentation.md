@@ -49,7 +49,7 @@ See [Building the C++ Agent](#building-the-c-plus-plus-agent) for further instal
 
 ## Usage and Configuration
 
-[Agent Usage and Configuration](Agent-Usage-and-Configuration "wikilink")
+[Agent Usage and Configuration](/Agent-Usage-and-Configuration "wikilink")
 
 ## Adapter Connectivity
 
