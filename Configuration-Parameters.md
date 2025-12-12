@@ -78,7 +78,7 @@ Configuration Parameters
 
 * `SchemaVersion` - Change the schema version to a different version number.
 
-    *Default*: 2.0
+    *Default*: _Current latest version_
 
 * `Sender` - The value for the sender header attribute.
 
