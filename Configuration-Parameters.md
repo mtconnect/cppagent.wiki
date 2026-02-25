@@ -331,7 +331,7 @@ Sinks {
 
 ## MQTT Entity Sink Documentation
 
-For detailed configuration, usage, and message format for the MQTT Entity Sink, see: [docs: MTConnect MQTT Entity Sink](src/mtconnect/sink/mqtt_entity_sink/README.md)
+For detailed configuration, usage, and message format for the MQTT Entity Sink, see: [docs: MTConnect MQTT Entity Sink](https://github.com/mtconnect/cppagent/tree/main/src/mtconnect/sink/mqtt_entity_sink)
 
 ### Adapter Configuration Items ###
 
