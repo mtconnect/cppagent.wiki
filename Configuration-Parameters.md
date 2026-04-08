@@ -534,14 +534,28 @@ logger_config configuration items
     * `output` - The output file or stream. If using a file, specify
       as: `"file <filename>"`. cout and cerr can be used to specify the
       standard output and standard error streams. *Default*s to the same
-      directory as the executable.
+      directory as the executable. 
+      
+      WARNING: Do not use this if there are spaces in the file name.
 
         *Default*: file `adapter.log`
+
+    * `file_name` - The name of the file to log to. This is the recommended way to specify the 
+       log file name. The file name may also contain spaces.
+
+    * `archive_pattern` - The file pattern used for the archive files. The pattern is documented 
+       [Boost Logger](https://www.boost.org/doc/libs/latest/libs/log/doc/html/log/detailed/sink_backends.html#log.detailed.sink_backends.text_file.file_rotation). 
+
+        *Default*: `agent_%Y-%m-%d_%H-%M-%S_%N.log` 
+
+    * `max_archive_size` - The maximum size of all the log files archived. Old files will be removed if they are over this size.
+
+        *Default*: 10M
 
     * `max_size` - The maximum log file size. Suffix can be K for kilobytes, M for megabytes, or
       G for gigabytes. No suffix will default to bytes (B). Case is ignored.
 
-        *Default*: 10M
+        *Default*: 2M
 
     * `max_index` - The maximum number of log files to keep.
 
