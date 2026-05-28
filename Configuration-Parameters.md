@@ -34,6 +34,11 @@ Configuration Parameters
 
     *Default*: false
 
+* `ExternalBaseUrl` - The URL root that is used when an absolute cross reference to files or documents. This is
+  used for the json $schema property to reference the schema files.
+
+    *Default*: http://localhost:<port>/ 
+
 * `JsonVersion`     - JSON Printer format. Old format: 1, new format: 2
 
     *Default*: 2
@@ -109,60 +114,158 @@ Configuration Parameters
 
     *Default*: 1
 
+#### Directories
+
+```
+Directories {
+   <name> {
+      Path = <file path>
+      Location = <url>
+      Default = <default file>
+   }
+}
+```
+
+#### Files 
+
+```
+Files {
+ <name> {
+    Path = <filesystem path>
+    Location = <url>
+  }
+  ...
+}
+```
+
+#### XML Schema Namespace Documents
+
+```
+DevicesNamespaces {
+}
+
+StreamsNamespaces {
+}
+
+AssetsNamespaces {
+}
+
+ErrorNamespaces {
+}
+```
+
+#### JSON Schema Documents
+
+```
+DevicesJsonSchema {
+}
+
+StreamsJsonSchema {
+}
+
+AssetsJsonSchema {
+}
+
+ErrorJsonSchema {
+}
+```
+
+#### XML Style Documents
+
+```
+DevicesStyles {
+  Location = <url>
+  Path = <location on file system>
+}
+
+StreamsStyles {
+  Location = <url>
+  Path = <location on file system>
+}
+
+AssetsStyles {
+  Location = <url>
+  Path = <location on file system>
+}
+
+ErrorStyles {
+  Location = <url>
+  Path = <location on file system>
+}
+```
+
+* `Location` - Required URL of the XSL stylesheet to include in the XML document.
+
+* `Path` - Optional file location. If the URL matches an existing file in the `Files` section, it will 
+  reference that file. 
+
+> Note: The agent will change `<version>` in the namespace `urn:mtconnect.org:MTConnect<doc>:<version>` 
+> to the declared `SchemaVersion` in the agent.
+
 #### Adapter General Configuration
 
 These can be overridden on a per-adapter basis
 
-* `Protocol` –Specify protocol. Options: [`shdr`|`mqtt`]
+```
+Adapters {
+  <name> {
+    <properties ... >
+  }
+}
+```
 
-    *Default*: shdr
+* `Adapters` - A block with multiple data source configurations. Each adapter is a block with a series of properties.
 
-* `ConversionRequired` - Global default for data item units conversion in the agent.
-  Assumes the adapter has already done unit conversion.
+  * `Protocol` – Specify protocol. Options: [`shdr`|`mqtt`]
 
-    *Default*: true
+      *Default*: shdr
 
-* `EnableSourceDeviceModels` - Allow adapters and data sources to supply Device
-  configuration
+  * `ConversionRequired` - Global default for data item units conversion in the agent.
+    Assumes the adapter has already done unit conversion.
 
-    *Default*: false
+      *Default*: true
 
-* `Heartbeat` – Overrides the heartbeat interval sent back from the adapter in the
-   `* PONG <hb>`. The heartbeat will always be this value in milliseconds.
+  * `EnableSourceDeviceModels` - Allow adapters and data sources to supply Device
+    configuration
 
-    *Default*: _None_
+      *Default*: false
 
-* `IgnoreTimestamps` - Overwrite timestamps with the agent time. This will correct
-  clock drift but will not give as accurate relative time since it will not take into
-  consideration network latencies. This can be overridden on a per adapter basis.
+  * `Heartbeat` – Overrides the heartbeat interval sent back from the adapter in the
+     `* PONG <hb>`. The heartbeat will always be this value in milliseconds.
 
-    *Default*: false
+      *Default*: _None_
 
-* `LegacyTimeout`	- The default length of time an adapter can be silent before it
-  is disconnected. This is only for legacy adapters that do not support heartbeats.
+  * `IgnoreTimestamps` - Overwrite timestamps with the agent time. This will correct
+     clock drift but will not give as accurate relative time since it will not take into
+    consideration network latencies. This can be overridden on a per adapter basis.
 
-    *Default*: 600
+      *Default*: false
 
-* `PreserveUUID` - Do not overwrite the UUID with the UUID from the adapter, preserve
-  the UUID in the Devices.xml file. This can be overridden on a per adapter basis.
+  * `LegacyTimeout`	- The default length of time an adapter can be silent before it
+    is disconnected. This is only for legacy adapters that do not support heartbeats.
 
-    *Default*: true
+      *Default*: 600
 
-* `ReconnectInterval` - The amount of time between adapter reconnection attempts.
-  This is useful for implementation of high performance adapters where availability
-  needs to be tracked in near-real-time. Time is specified in milliseconds (ms).
+  * `PreserveUUID` - Do not overwrite the UUID with the UUID from the adapter, preserve
+    the UUID in the Devices.xml file. This can be overridden on a per adapter basis.
 
-    *Default*: 10000
+      *Default*: true
 
-* `ShdrVersion` - Specifies the SHDR protocol version used by the adapter. When greater than one (1),
-  allows multiple complex observations, like `Condition` and `Message` on the same line. If it equials one (1),
-  then any observation requiring more than a key/value pair need to be on separate lines. This is the default for all adapters.
+  * `ReconnectInterval` - The amount of time between adapter reconnection attempts.
+    This is useful for implementation of high performance adapters where availability
+    needs to be tracked in near-real-time. Time is specified in milliseconds (ms).
 
-    *Default*: 1
+      *Default*: 10000
 
-* `UpcaseDataItemValue` - Always converts the value of the data items to upper case.
+  * `ShdrVersion` - Specifies the SHDR protocol version used by the adapter. When greater than one (1),
+    allows multiple complex observations, like `Condition` and `Message` on the same line. If it equials one (1),
+    then any observation requiring more than a key/value pair need to be on separate lines. This is the default for all adapters.
 
-    *Default*: true
+      *Default*: 1
+
+  * `UpcaseDataItemValue` - Always converts the value of the data items to upper case.
+
+      *Default*: true
 
 #### REST Service Configuration
 
