@@ -142,33 +142,75 @@ Files {
 
 ```
 DevicesNamespaces {
+  <prefix> {
+    Urn = <Namespace>
+    Path = <filesystem path>
+    Location = <url>
+  }
 }
 
 StreamsNamespaces {
+  <prefix> {
+    Urn = <Namespace>
+    Path = <filesystem path>
+    Location = <url>
+  }
 }
 
 AssetsNamespaces {
+  <prefix> {
+    Urn = <Namespace>
+    Path = <filesystem path>
+    Location = <url>
+  }
 }
 
 ErrorNamespaces {
+  <prefix> {
+    Urn = <Namespace>
+    Path = <filesystem path>
+    Location = <url>
+  }
 }
 ```
+
+* `prefix` - The XML Schema namespace prefix to associate with the `Location` in the XML document.
+
+  > Note: If the prefix is 'm', it MUST be associated with the MTConnect schema. 
+
+* `Location` - The relative or absolute URL for the schema document
+
+* `Path` - Optional location on the file system of the schema file.If the URL matches an existing file in the `Files` section, it will 
+  reference that file. 
 
 #### JSON Schema Documents
 
 ```
 DevicesJsonSchema {
+  Path = <filesystem path>
+  Location = <url>
 }
 
 StreamsJsonSchema {
+  Path = <filesystem path>
+  Location = <url>
 }
 
 AssetsJsonSchema {
+  Path = <filesystem path>
+  Location = <url>
 }
 
 ErrorJsonSchema {
+  Path = <filesystem path>
+  Location = <url>
 }
 ```
+
+* `Location` - The absolute URL for the schema document
+
+* `Path` - Optional location on the file system of the schema file.If the URL matches an existing file in the `Files` section, it will 
+  reference that file. 
 
 #### XML Style Documents
 
@@ -194,7 +236,7 @@ ErrorStyles {
 }
 ```
 
-* `Location` - Required URL of the XSL stylesheet to include in the XML document.
+* `Location` - The relative or absolute URL for the XSL document
 
 * `Path` - Optional file location. If the URL matches an existing file in the `Files` section, it will 
   reference that file. 
@@ -209,7 +251,7 @@ These can be overridden on a per-adapter basis
 ```
 Adapters {
   <name> {
-    <properties ... >
+    <properties depending on adapter specfics... >
   }
 }
 ```
@@ -625,7 +667,7 @@ For detailed configuration, usage, and message format for the MQTT Entity Sink, 
 logger_config configuration items
 -----
 
-* `logger_config` - The logging configuration section.
+* `logger_config` or `logging` - The logging configuration section.
 
     * `logging_level` - The logging level: `trace`, `debug`, `info`, `warn`,
         `error`, or `fatal`.
