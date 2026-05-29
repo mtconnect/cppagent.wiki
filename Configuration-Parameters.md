@@ -116,7 +116,7 @@ Configuration Parameters
 
 #### Directories
 
-```
+```nginx
 Directories {
    <name> {
       Path = <file path>
@@ -128,7 +128,7 @@ Directories {
 
 #### Files 
 
-```
+```nginx
 Files {
  <name> {
     Path = <filesystem path>
@@ -140,7 +140,7 @@ Files {
 
 #### XML Schema Namespace Documents
 
-```
+```nginx
 DevicesNamespaces {
   <prefix> {
     Urn = <Namespace>
@@ -185,7 +185,7 @@ ErrorNamespaces {
 
 #### JSON Schema Documents
 
-```
+```nginx
 DevicesJsonSchema {
   Path = <filesystem path>
   Location = <url>
@@ -214,7 +214,7 @@ ErrorJsonSchema {
 
 #### XML Style Documents
 
-```
+```nginx
 DevicesStyles {
   Location = <url>
   Path = <location on file system>
@@ -248,7 +248,7 @@ ErrorStyles {
 
 These can be overridden on a per-adapter basis
 
-```
+```nginx
 Adapters {
   <name> {
     <properties depending on adapter specfics... >
@@ -334,7 +334,7 @@ Adapters {
 
 * `HttpHeaders`     - Additional headers to add to the HTTP Response for CORS Security
 
-    > Example: ```
+    > Example: ```nginx
     > HttpHeaders {
     >   Access-Control-Allow-Origin = *
     >   Access-Control-Allow-Methods = GET
@@ -630,7 +630,7 @@ For detailed configuration, usage, and message format for the MQTT Entity Sink, 
 	>
 
 	Example mqtt adapter block:
-	```json
+	```nginx
 	mydevice {
 			Protocol = mqtt
 			MqttHost = localhost
@@ -680,7 +680,7 @@ logger_config configuration items
 
 Example: This changes the default log file name from agent.log to mtconnect_agent.log and creates a similar timestamped log archive. The total size of all the archives is capped at 100M, and a new log file is created every day. There can be a maximum of 20 10Mb archived log files at any time. 
 
-```
+```nginx
 logger_config {
   file_name = mtconnect_agent.log
   archive_pattern = mtconnect_agent_%Y-%m-%d_%H-%M-%S_%N.log
