@@ -256,6 +256,17 @@ Adapters {
 }
 ```
 
+Example:
+
+```
+Adapters {
+  Device001 {
+    Host = 192.168.2.240
+    Port = 7880    
+  }
+}
+```
+
 * `Adapters` - A block with multiple data source configurations. Each adapter is a block with a series of properties.
 
   * `Protocol` – Specify protocol. Options: [`shdr`|`mqtt`]
@@ -667,6 +678,19 @@ For detailed configuration, usage, and message format for the MQTT Entity Sink, 
 logger_config configuration items
 -----
 
+Example: This changes the default log file name from agent.log to mtconnect_agent.log and creates a similar timestamped log archive. The total size of all the archives is capped at 100M, and a new log file is created every day. There can be a maximum of 20 10Mb archived log files at any time. 
+
+```
+`logger_config` {
+  file_name = mtconnect_agent.log
+  archive_pattern = mtconnect_agent_%Y-%m-%d_%H-%M-%S_%N.log
+  max_archive_size = 100M
+  schedule = DAILY
+  max_size = 10M
+  max_index = 20
+}
+```
+
 * `logger_config` or `logging` - The logging configuration section.
 
     * `logging_level` - The logging level: `trace`, `debug`, `info`, `warn`,
@@ -676,14 +700,14 @@ logger_config configuration items
 
         Note: when running Agent with `agent debug`, `logging_level` will be set to `debug`.
 
-    * `output` - The output file or stream. If using a file, specify
+    * `output` - **⚠️deprecated:** The output file or stream. If using a file, specify
       as: `"file <filename>"`. cout and cerr can be used to specify the
       standard output and standard error streams. *Default*s to the same
       directory as the executable. 
       
       WARNING: Do not use this if there are spaces in the file name.
 
-        *Default*: file `adapter.log`
+        *Default*: file `agent.log`
 
     * `file_name` - The name of the file to log to. This is the recommended way to specify the 
        log file name. The file name may also contain spaces.
