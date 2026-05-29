@@ -37,7 +37,7 @@ Configuration Parameters
 * `ExternalBaseUrl` - The URL root that is used when an absolute cross reference to files or documents. This is
   used for the json $schema property to reference the schema files.
 
-    *Default*: http://localhost:<port>/ 
+    *Default*: http://localhost:[port]/ 
 
 * `JsonVersion`     - JSON Printer format. Old format: 1, new format: 2
 
