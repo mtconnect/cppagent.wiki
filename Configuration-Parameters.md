@@ -334,12 +334,14 @@ Adapters {
 
 * `HttpHeaders`     - Additional headers to add to the HTTP Response for CORS Security
 
-    > Example: ```nginx
-    > HttpHeaders {
-    >   Access-Control-Allow-Origin = *
-    >   Access-Control-Allow-Methods = GET
-    >   Access-Control-Allow-Headers = Content-Type
-    > }```
+    > Example: 
+    ```nginx
+      HttpHeaders {
+       Access-Control-Allow-Origin = *
+       Access-Control-Allow-Methods = GET
+       Access-Control-Allow-Headers = Content-Type
+    }
+    ```
 
 * `Port`	- The port number the agent binds to for requests.
 
