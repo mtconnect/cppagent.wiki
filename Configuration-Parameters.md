@@ -681,7 +681,7 @@ logger_config configuration items
 Example: This changes the default log file name from agent.log to mtconnect_agent.log and creates a similar timestamped log archive. The total size of all the archives is capped at 100M, and a new log file is created every day. There can be a maximum of 20 10Mb archived log files at any time. 
 
 ```
-`logger_config` {
+logger_config {
   file_name = mtconnect_agent.log
   archive_pattern = mtconnect_agent_%Y-%m-%d_%H-%M-%S_%N.log
   max_archive_size = 100M
