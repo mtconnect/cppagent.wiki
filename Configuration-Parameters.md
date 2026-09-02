@@ -72,6 +72,11 @@ Configuration Parameters
 
     *Default*: 10 seconds
 
+* `MonitorResources` - Monitor the number of open file descriptors and memory of the agent. Fixed interval of 15 seconds and 
+   logs at the `INFO` level.
+
+    *Default*: false
+
 * `Pretty` - Pretty print the output with indententation
 
     *Default*: false
