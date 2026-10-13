@@ -7,6 +7,11 @@ Configuration Parameters
 
     *Default*: UUID derived from the IP address and port of the agent
 
+* `BrowerView` – The html file to render when the accepts prioritizes html. The value is a 
+   to the file.
+
+    *Default*: _nothing_
+
 * `BufferSize` - The 2^X number of slots available in the circular
   buffer for samples, events, and conditions.
 
