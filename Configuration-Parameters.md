@@ -39,6 +39,13 @@ Configuration Parameters
 
     *Default*: false
 
+* `DisconnectRemovesAllAssets` - When an adapter disconnects, remove all assets for the
+  device it is the primary adapter for (the adapter's `Device`). Assets of devices listed in
+  `AdditionalDevices` are not removed. This can be overridden on a per adapter basis.
+
+  _Default_: false
+
+
 * `ExternalBaseUrl` - The URL root that is used when an absolute cross reference to files or documents. This is
   used for the json $schema property to reference the schema files.
 
